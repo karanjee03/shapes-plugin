@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\circle.dir/objects.a
+C:\msys64\ucrt64\bin\ar.exe qc CMakeFiles\circle.dir/objects.a @CMakeFiles\circle.dir\objects1.rsp
+C:\msys64\ucrt64\bin\c++.exe -shared -o plugins\circle.dll -Wl,--out-implib,libcircle.dll.a -Wl,--major-image-version,0,--minor-image-version,0 -Wl,--whole-archive CMakeFiles\circle.dir/objects.a -Wl,--no-whole-archive @CMakeFiles\circle.dir\linkLibs.rsp

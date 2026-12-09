@@ -1,0 +1,5 @@
+D:/cpp/oop/newcpp/shapes/shapes-plugin/build/CMakeFiles/shapes.dir
+D:/cpp/oop/newcpp/shapes/shapes-plugin/build/CMakeFiles/circle.dir
+D:/cpp/oop/newcpp/shapes/shapes-plugin/build/CMakeFiles/rectangle.dir
+D:/cpp/oop/newcpp/shapes/shapes-plugin/build/CMakeFiles/edit_cache.dir
+D:/cpp/oop/newcpp/shapes/shapes-plugin/build/CMakeFiles/rebuild_cache.dir
